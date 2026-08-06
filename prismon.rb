@@ -5,21 +5,21 @@
 class Prismon < Formula
   desc "Proxy HTTPS local para auditar chamadas de ferramentas LLM"
   homepage "https://github.com/leozanchett/prismon-cli"
-  version "0.3.3"
+  version "0.3.4"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/leozanchett/prismon-cli/releases/download/v0.3.3/prismon_0.3.3_darwin_amd64.tar.gz"
-      sha256 "672e222adb3e90099cf8dd9c15a879ae1ef6a4ceb33c2ef86f14b4490a3a4551"
+      url "https://github.com/leozanchett/prismon-cli/releases/download/v0.3.4/prismon_0.3.4_darwin_amd64.tar.gz"
+      sha256 "4b3e090435c5e06ede70102673fd369c980f8656a03ec47ec117d35bd9936cec"
 
       def install
         bin.install "prismon"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/leozanchett/prismon-cli/releases/download/v0.3.3/prismon_0.3.3_darwin_arm64.tar.gz"
-      sha256 "07d283c9896773214e10558e63d0d8c61df727cff39c9b8c8a8930fa53d11e13"
+      url "https://github.com/leozanchett/prismon-cli/releases/download/v0.3.4/prismon_0.3.4_darwin_arm64.tar.gz"
+      sha256 "9fa6e624d5606b4813c864b9750b7b3088ca912659baf824912e2c1f6a1fbc27"
 
       def install
         bin.install "prismon"
@@ -29,15 +29,15 @@ class Prismon < Formula
 
   on_linux do
     if Hardware::CPU.intel? and Hardware::CPU.is_64_bit?
-      url "https://github.com/leozanchett/prismon-cli/releases/download/v0.3.3/prismon_0.3.3_linux_amd64.tar.gz"
-      sha256 "8b2920cecafd8a855e94fed53054a48d381b39c4369cde69a004651ce00f5220"
+      url "https://github.com/leozanchett/prismon-cli/releases/download/v0.3.4/prismon_0.3.4_linux_amd64.tar.gz"
+      sha256 "ca03bd6eb149a81f85f7ae911dba51a1b745cb724417c3b434b2b27f34b78211"
       def install
         bin.install "prismon"
       end
     end
     if Hardware::CPU.arm? and Hardware::CPU.is_64_bit?
-      url "https://github.com/leozanchett/prismon-cli/releases/download/v0.3.3/prismon_0.3.3_linux_arm64.tar.gz"
-      sha256 "b4064ad64e24f99dbabca5274e34565925cba2fe8afb6b63b23f0502ef0929c4"
+      url "https://github.com/leozanchett/prismon-cli/releases/download/v0.3.4/prismon_0.3.4_linux_arm64.tar.gz"
+      sha256 "217ee2dc282d82d76e6eb17ae28ee7efd1f03b5f34aa54f37ab168fea2ff4034"
       def install
         bin.install "prismon"
       end
